@@ -1,6 +1,6 @@
 ---
 name: reviewer
-description: Reviews a whole implemented feature against its plan and reports defects. Dispatched only by picard's make-it-so skill.
+description: Reviews a whole implemented feature against its plan and reports defects. Dispatched only by picard's make-it-so and engage skills.
 model: opus
 effort: high
 experimental:

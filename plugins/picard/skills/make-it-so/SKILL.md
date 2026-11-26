@@ -18,7 +18,7 @@ Requirement: $ARGUMENTS
 
 If nothing follows "Requirement:", it is what the user described in the conversation.
 
-The steps below each name a flow file that holds the rules of that step, and the parameters given here fill the places each flow file leaves open. Read `${CLAUDE_SKILL_DIR}/flow/orchestration.md` now: its rules hold for the whole run. Read each step's file when you reach the step, and read a file again whenever its content is no longer in view, for instance after the conversation was compacted.
+The steps below each name a flow file that holds the rules of that step; they are shared with picard's other commands, and the parameters given here fill the places where the commands differ. Read `${CLAUDE_SKILL_DIR}/flow/orchestration.md` now: its rules hold for the whole run. Read each step's file when you reach the step, and read a file again whenever its content is no longer in view, for instance after the conversation was compacted.
 
 ## 1. Feature directory
 

@@ -1,6 +1,6 @@
 ---
 name: builder
-description: Implements one task of a planned feature, or applies review fixes or rebase conflict resolutions, and commits it. Dispatched only by picard's make-it-so skill.
+description: Implements one task of a planned feature, or applies review fixes or rebase conflict resolutions, and commits it. Dispatched only by picard's make-it-so and engage skills.
 model: opus
 effort: medium
 experimental:
