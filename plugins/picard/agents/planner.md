@@ -1,6 +1,6 @@
 ---
 name: planner
-description: Plans a feature for make-it-so, writing PLAN.md, CHECKS.md and one task file per task under .picard/<feature-dir>/. Dispatched only by picard's make-it-so, engage and number-one skills.
+description: Plans a feature for make-it-so, writing PLAN.md, CHECKS.md and one task file per task under .picard/<feature-dir>/. Dispatched only by picard's make-it-so, engage, number-one and all-hands-battle-stations skills.
 model: opus
 effort: high
 experimental:

@@ -1,6 +1,6 @@
 ---
 name: runner
-description: Runs the requested scope of a make-it-so CHECKS.md literally, writes raw results per entry and replies with one line per entry. Dispatched only by picard's make-it-so and engage skills.
+description: Runs the requested scope of a make-it-so CHECKS.md literally, writes raw results per entry and replies with one line per entry. Dispatched only by picard's make-it-so, engage and all-hands-battle-stations skills.
 model: haiku
 effort: low
 tools: Bash, Read, Write
