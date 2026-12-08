@@ -1,0 +1,22 @@
+{
+  "name": "picard",
+  "description": "Eight user-invoked commands: make-it-so implements a feature through a lightweight orchestrator (one planning pass, builder subagents per task, a Haiku check runner, one review, integration of the work branch), engage fixes a reported problem as a hotfix, all-hands-battle-stations does the same for one feature or fix in a git worktree of its own so that several sessions can run in parallel, number-one only plans a feature, run-level-one-diagnostic checks the repository or the current branch against the project's binding engineering principles, tea-earl-gray-hot makes those principles binding, you-have-the-bridge writes a handoff.md from which a new session can continue the work, and report briefs from it at a session start.",
+  "version": "1.0.0",
+  "icon": "./assets/icon.png",
+  "author": {
+    "name": "Patrick Tetz"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ExitCode/claude-plugins",
+  "homepage": "https://github.com/ExitCode/claude-plugins",
+  "keywords": [
+    "agents",
+    "subagents",
+    "orchestration",
+    "planning",
+    "code-review",
+    "git-worktree",
+    "engineering-principles",
+    "handoff"
+  ]
+}
